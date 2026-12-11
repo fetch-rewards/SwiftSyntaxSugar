@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 This project adheres to [Semantic Versioning](https://semver.org).
 
+## 🚀 [Version 0.2.0](https://github.com/fetch-rewards/SwiftSyntaxSugar/releases/tag/0.2.0) - December 11, 2026 ([Full Changelog](https://github.com/fetch-rewards/SwiftSyntaxSugar/compare/0.1.2...0.2.0))
+
+### 📦 Dependencies
+
+- Support a range of swift-syntax versions ([#80](https://github.com/fetch-rewards/SwiftSyntaxSugar/pull/80))
+
 ## 🚀 [Version 0.1.2](https://github.com/fetch-rewards/SwiftSyntaxSugar/releases/tag/0.1.2) - October 27, 2025 ([Full Changelog](https://github.com/fetch-rewards/SwiftSyntaxSugar/compare/0.1.1...0.1.2))
 
 ### 📝 Documentation
